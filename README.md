@@ -1,3 +1,9 @@
+## Output Preview
+
+The following screenshot shows an example of the processed news monitoring report produced by the automation.
+
+![Daily News Monitoring Report Output](daily-news-monitoring-report-output.png)
+
 # Daily News Monitoring Report Automation with Excel VBA
 
 ## Overview
